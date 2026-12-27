@@ -2,6 +2,16 @@
   var myNav = $(".navbar-sticky");
   var hasStickyNav = myNav.length > 0;
   var stickyTop = hasStickyNav ? myNav.offset().top : 0;
+  var primaryNav = $("#primary-nav");
+  var navToggle = $(".navbar-toggle[aria-controls='primary-nav']");
+
+  primaryNav.on("shown.bs.collapse", function () {
+    navToggle.attr("aria-expanded", "true");
+  });
+
+  primaryNav.on("hidden.bs.collapse", function () {
+    navToggle.attr("aria-expanded", "false");
+  });
 
   function stickyNavigation() {
     if (!hasStickyNav) {
