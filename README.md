@@ -1,3 +1,5 @@
+Personal Website made for Binu John Mathews by Jijish Thomas
+
 # Binu Vocal Trainer Website
 
 Static website for Binu John Mathews, vocal trainer, performer, lyricist and composer from Kerala, India. The 2027 campaign highlights personalised online vocal learning for children, teenagers and adults, from beginners through advanced singers.
